@@ -6,7 +6,6 @@
 [![Gmail Badge](https://img.shields.io/badge/-dayvisond09@gmail.com-F2F0E3?style=flat&logo=Gmail&color=EA4335&logoColor=white&link=mailto:dayvisond09@gmail.com)](mailto:dayvisond09@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=flat&logo=discord&logoColor=white&link=https://discord.com/invite/DayvisonDunga#2981)](https://discord.com/invite/DayvisonDunga#2981)
 
-
 Tenho experiência em Suporte Técnico e estou em transição para o Desenvolvimento Web (Front-End). No momento, estudo **HTML, CSS e JavaScript**, após consolidar esses conhecimentos, pretendo focar em **Angular 17+**.
 
 🎓 Graduado em Sistemas de Informação  
@@ -14,7 +13,6 @@ Tenho experiência em Suporte Técnico e estou em transição para o Desenvolvim
 🚀 Buscando oportunidades como **Desenvolvedor Júnior**
 
 Aqui você vai encontrar meus projetos e experimentos enquanto avanço na carreira de desenvolvimento.
-
 
 ---
 
@@ -70,26 +68,5 @@ Aqui você vai encontrar meus projetos e experimentos enquanto avanço na carrei
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" 
 />
 
-
 <br/>
 <br/>
-
-### 📊 Estatísticas
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayvisondunga&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p> <br/><br/><br/><br/>
-
-
-<br/>
-
-
-<p align="right" font-weight="bold">
-    <strong>Contador de Visitas</strong>
-</p>
-<div align="right">   <img alingn="left" src="https://profile-counter.glitch.me/dayvisondunga/count.svg" /></div>
